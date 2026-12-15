@@ -1,16 +1,28 @@
-# Superpowers Skills
+# Superpowers Skills — ChatGPT Projects Edition
 
-Community-editable skills for Claude Code's superpowers plugin.
+This repository contains 31 Superpowers skill documents renamed and flattened for convenient upload into ChatGPT Projects.
 
-## Structure
+## Files
 
-- `skills/` - Core skills library
-- `scripts/` - Utility scripts for skill management
+All skill documents are stored directly in `skills/` using this filename pattern:
 
-## Installation
+`<category><skill-name>skills.md`
 
-This repository is automatically cloned by the superpowers plugin to `~/.config/superpowers/skills/`.
+For example:
+- `collaborationbrainstormingskills.md`
+- `debuggingsystematicdebuggingskills.md`
+- `architecturepreservingproductivetensionsskills.md`
 
-## Contributing
+The original Markdown contents are preserved; only file paths and names have changed.
 
-Users can fork this repo and submit PRs with new skills or improvements to existing ones.
+## Using in ChatGPT Projects
+
+Upload the Markdown files from `skills/` as Project Sources. Add any project-wide behavior or workflow requirements to the Project Instructions.
+
+## Compatibility note
+
+This flattened layout is intended for convenient reference in ChatGPT Projects. It is not the original directory layout expected by the Superpowers plugin for Claude Code or other coding agents. Use the original upstream layout if you need that plugin's automatic skill discovery.
+
+## Source
+
+Based on the Superpowers Skills repository by its original contributors. See the repository history and LICENSE for attribution and license terms.
